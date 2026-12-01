@@ -37,6 +37,7 @@ public class FloorFillGenerator : MonoBehaviour
 
             while (queue.Count > 0)
             {
+                //checks current tile up, down left and right to see if its discovered, If it isnt add to queue and add to discovered
                 Vector2 currentTile = queue.Dequeue();
                 discovered.Add(currentTile);
                 if (tileMapGenerator._tileMap[((int)currentTile.y), ((int)currentTile.x)] == 0)

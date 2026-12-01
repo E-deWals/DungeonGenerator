@@ -50,6 +50,7 @@ public class TileMapGenerator : MonoBehaviour
         {
             for (int j = 0; j < cols - 1; j++)
             {
+                //selects wich asset is spawned
                 int caseToCheck = tileMap[i, j] * 8 + tileMap[i, j + 1] + tileMap[i + 1, j] * 4 + tileMap[i + 1, j + 1] * 2;
                 if (prefabsToSpawn[caseToCheck] == null)
                 {
